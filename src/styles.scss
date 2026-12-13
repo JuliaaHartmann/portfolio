@@ -8,31 +8,24 @@ $fonte-padrao: Georgia, 'Times New Roman', serif;
   $primary: $cor-primaria,
   $secondary: $cor-secundaria,
   $font-family-base: $fonte-padrao,
-  $font-family-sans-serif: $fonte-padrao,
+  $font-family-sans-serif: $fonte-padrao
 );
 
 @use 'bootstrap-icons';
 
-section{
+section {
   display: flex;
-
   min-height: 100vh;
 }
 
 .sobre-banner-text {
-  background: linear-gradient( 90deg,
-    rgba(243, 231, 200, 0.906),
-    rgba(210, 170, 175, 0.925) 60%);
+  background: linear-gradient(90deg, rgba(243, 231, 200, 0.906), rgba(210, 170, 175, 0.925) 60%);
   background-clip: text;
   color: transparent;
 }
 
 .sobre-banner-img {
-  background: linear-gradient(
-    90deg,
-    rgba(243, 231, 200, 0.906),
-    rgba(210, 170, 175, 0.925) 60%
-  );
+  background: linear-gradient(90deg, rgba(243, 231, 200, 0.906), rgba(210, 170, 175, 0.925) 60%);
   border-radius: 33% 67% 53% 47% / 66% 41% 59% 34%;
   height: 25rem;
   width: 25rem;
@@ -48,4 +41,64 @@ section{
   width: 95%;
   height: 95%;
   object-fit: contain;
+}
+
+.habilidade-icone {
+  width: 64px;
+  height: 64px;
+  min-width: 64px;
+  padding: 8px;
+  object-fit: contain;
+  background-color: #292c2f;
+  border-radius: 14px;
+}
+
+/* Tecnologias dos projetos */
+.projeto-tecnologia {
+  font-family: $fonte-padrao;
+  font-size: 0.85rem;
+  font-weight: 400;
+
+  color: #e9e1d0;
+  background-color: rgba(243, 231, 200, 0.05);
+
+  border: 1px solid rgba(243, 231, 200, 0.15);
+  border-radius: 6px;
+
+  padding: 0.4rem 0.75rem;
+}
+
+/* Ações dos projetos */
+.projeto-acoes {
+  margin-top: 0.25rem;
+}
+
+/* Aplicação e Ver imagem: ações secundárias */
+.projeto-btn-aplicacao,
+.projeto-btn-imagem {
+  color: $cor-primaria;
+  background-color: transparent;
+  border: 1px solid rgba(243, 231, 200, 0.3);
+  border-radius: 50rem;
+
+  padding: 0.45rem 0.9rem;
+  font-size: 0.9rem;
+
+  transition:
+    background-color 0.2s ease,
+    border-color 0.2s ease;
+}
+
+.projeto-btn-aplicacao:hover,
+.projeto-btn-imagem:hover {
+  color: $cor-primaria;
+  background-color: rgba(243, 231, 200, 0.08);
+  border-color: rgba(243, 231, 200, 0.65);
+}
+
+/* Acessibilidade */
+.projeto-btn-aplicacao:focus-visible,
+.projeto-btn-imagem:focus-visible {
+  outline: 2px solid $cor-primaria;
+  outline-offset: 3px;
 }
