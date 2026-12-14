@@ -120,7 +120,7 @@ export class Projetos {
         'Sistema web Full Stack para gerenciamento de uma escola de cursos, incluindo cursos, categorias, módulos, turmas, alunos, instrutores e matrículas. Desenvolvido com arquitetura em camadas, Entity Framework Core, SQL Server e integração contínua com GitHub Actions.',
       urlImagem: 'gif/escoladecursos.gif',
       urlRepositorio: 'https://github.com/JuliaaHartmann/escola-de-cursos',
-      urlAplicacao: 'https://escola-de-cursos-d6bagnbrc3h9dacj.chilecentral-01.azurewebsites.net/',
+      // urlAplicacao: 'https://escola-de-cursos-d6bagnbrc3h9dacj.chilecentral-01.azurewebsites.net/',
       tecnologias: [
         'C#',
         '.NET 10',
