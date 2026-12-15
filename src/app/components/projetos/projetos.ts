@@ -104,6 +104,7 @@ export class Projetos {
         'Sistema web para organização pessoal, com gerenciamento de contatos, compromissos, tarefas, categorias e despesas. Desenvolvido com ASP.NET Core MVC, arquitetura em camadas, SQL Server e integração contínua com GitHub Actions.',
       urlImagem: '',
       urlRepositorio: 'https://github.com/JuliaaHartmann/e-agenda',
+      urlAplicacao: 'https://e-agenda-gmbfawbqaghrbkaa.chilecentral-01.azurewebsites.net/',
       tecnologias: [
         'C#',
         '.NET 10',
